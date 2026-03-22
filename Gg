@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>خدمة البحث عن عمل في ألمانيا</title>
+  <style>
+    /* ---------- Reset & Fonts ---------- */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background-color: #f9f9f9; color: #333; line-height: 1.6; }
+    a { text-decoration: none; }
+
+    /* ---------- Container ---------- */
+    .container { max-width: 900px; margin: auto; padding: 20px; }
+
+    /* ---------- Header ---------- */
+    header { text-align: center; padding: 60px 20px; background-color: #0056b3; color: white; }
+    header h1 { font-size: 2.5em; margin-bottom: 20px; }
+    header p { font-size: 1.2em; }
+
+    /* ---------- CTA Button ---------- */
+    .btn { display: inline-block; padding: 15px 30px; margin-top: 20px; background-color: #ff9800; color: white; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+    .btn:hover { background-color: #e68900; }
+
+    /* ---------- Section Titles ---------- */
+    h2 { color: #0056b3; margin-bottom: 20px; text-align: center; }
+
+    /* ---------- Benefits ---------- */
+    .benefits { display: flex; flex-wrap: wrap; justify-content: space-around; margin: 40px 0; }
+    .benefit { background-color: white; padding: 20px; margin: 10px; flex: 1 1 250px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    .benefit h3 { margin-bottom: 10px; color: #ff9800; }
+
+    /* ---------- Testimonials ---------- */
+    .testimonials { background-color: #e0f0ff; padding: 40px 20px; border-radius: 10px; margin: 40px 0; }
+    .testimonial { margin-bottom: 20px; }
+    .testimonial p { font-style: italic; }
+
+    /* ---------- Footer ---------- */
+    footer { text-align: center; padding: 30px 20px; background-color: #333; color: white; margin-top: 40px; border-top: 5px solid #ff9800; }
+    footer a { color: #ff9800; margin: 0 10px; }
+    
+    /* ---------- Responsive ---------- */
+    @media(max-width: 768px){
+      .benefits { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>لقِّي خدمة بألمانيا بسهولة وبدون تعقيدات</h1>
+    <p>نقدمو لك استشارة، تجهيز السيرة الذاتية، ومتابعة فرص العمل المناسبة ليك.</p>
+    <a href="#cta" class="btn">سجل الآن واحصل على استشارة مجانية</a>
+  </header>
+
+  <div class="container">
+
+    <!-- Benefits -->
+    <section>
+      <h2>الفوائد ديال الخدمة</h2>
+      <div class="benefits">
+        <div class="benefit">
+          <h3>نوفر عليك الوقت</h3>
+          <p>ما خصكش تبحث ساعات طويلة على فرص العمل، حنا نديروها نيابة عنك.</p>
+        </div>
+        <div class="benefit">
+          <h3>زيادة فرص النجاح</h3>
+          <p>نساعدك تختار الوظائف المناسبة ونجهزك للمقابلات.</p>
+        </div>
+        <div class="benefit">
+          <h3>دعم مستمر</h3>
+          <p>نرافقك حتى بعد التسجيل ونردو على أي استفسار.</p>
+        </div>
+        <div class="benefit">
+          <h3>نصائح عملية</h3>
+          <p>تعلم كيفاش تكتب CV احترافي وتنجح فالمقابلات.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <h2>شهادات العملاء</h2>
+      <div class="testimonial">
+        <p>"خدمة رائعة! لقيت وظيفة في ألمانيا بسرعة كبيرة." – محمد</p>
+      </div>
+      <div class="testimonial">
+        <p>"الاستشارة كانت مفيدة جداً ونصائحهم ساعدتني ننجح فالمقابلة." – سميرة</p>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" style="text-align:center; margin:60px 0;">
+      <h2>ابدأ رحلتك للعمل بألمانيا</h2>
+      <a href="mailto:example@email.com" class="btn">سجل الآن</a>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>تواصل معنا: 
+      <a href="mailto:example@email.com">ايميل</a> | 
+      <a href="tel:+49123456789">واتساب</a>
+    </p>
+    <p>حقوق النشر &copy; 2026</p>
+  </footer>
+
+</body>
+</html>
